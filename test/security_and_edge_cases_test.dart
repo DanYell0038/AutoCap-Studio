@@ -253,10 +253,10 @@ void main() {
         executablePathOverride: fakeExe.path,
       );
       expect(found, isNotNull);
-      expect(p.canonicalize(found!.ffmpegPath), p.canonicalize(ffmpegBin.path));
+      expect(p.canonicalize(found!.ffmpegPath), p.canonicalize(ffmpegBin.resolveSymbolicLinksSync()));
       expect(
         p.canonicalize(found.ffprobePath),
-        p.canonicalize(ffprobeBin.path),
+        p.canonicalize(ffprobeBin.resolveSymbolicLinksSync()),
       );
     });
   });
