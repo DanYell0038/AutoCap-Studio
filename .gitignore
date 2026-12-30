@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+build/
+/coverage/
+.widget_preview/
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio / Gradle
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+android/.kotlin/
+android/captures/
+
+# Secrets, Signing & Local Environment
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+key.properties
+**/key.properties
+local.properties
+**/local.properties
+
+# Offline ASR Models & Downloads
+*.onnx
+*.ort
+*.tar.bz2
+/models/
+**/models/
+
+# Bundled Media Binaries (not committed to source control)
+ffmpeg.exe
+ffprobe.exe
+
+# Release Packages & Temporary Renders
+/dist/
+*.zip
+SHA256SUMS.txt
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.ass
+*.srt
