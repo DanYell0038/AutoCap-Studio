@@ -3,6 +3,8 @@
 Tired of video editors locking basic auto-captions behind monthly subscriptions, adding watermarks to your exports, or uploading your private footage to the cloud?  
 AutoCap Studio was built to solve that—a completely free, open-source, 100% offline AI video editor ;)
 
+https://github.com/user-attachments/assets/ad65bdfd-fca9-4609-ad76-9bdcb6a36b21
+
 ## 1. WHAT IS IT ❓
 
 - AutoCap Studio is a local AI video editor designed for fast, high-retention content creation without paywalls or cloud dependencies.
@@ -24,6 +26,9 @@ AutoCap Studio was built to solve that—a completely free, open-source, 100% of
 - 📱 Built with **Flutter & Dart** for a smooth, responsive interface across Windows and Android.
 - 🧠 Powered locally by **sherpa-onnx** for on-device speech recognition and **FFmpeg / libass** for video processing and caption rendering.
 - 🛡️ Designed with security in mind—uses strict process isolation, sanitized subtitle parsing, and local-only file handling with zero telemetry.
+<img width="1363" height="739" alt="Screenshot 1" src="https://github.com/user-attachments/assets/6e96c856-cfbf-4273-a750-350ec8cf949b" />
+<img width="1365" height="733" alt="Screenshot 2" src="https://github.com/user-attachments/assets/169e7472-02f4-437c-8364-bb7a8b61cfe5" />
+
 
 ## 4. HOW TO USE IT 🖱️
 
